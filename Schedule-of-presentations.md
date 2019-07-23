@@ -1,7 +1,7 @@
 * June 25: Gelman A, Little TC. Poststratification into many categories using hierarchical logistic regression. Surv Methodol. 1997;23:127–35. (Matthew)
 * July 9: Lumley T, Scott A. Fitting Regression Models to Survey Data. Stat Sci. Institute of Mathematical Statistics; 2017;32:265–78. (Mike)
 * July 16: Gelman A. Struggles with Survey Weighting and Regression Modeling. Stat Sci. Institute of Mathematical Statistics; 2007;22:153–64. (Taylor)
-* July 23: Little RJA. Post-Stratification: A Modeler’s Perspective. J Am Stat Assoc. Taylor & Francis; 1993;88:1001–12. (Matthew)
+* ~~July 23: Little RJA. Post-Stratification: A Modeler’s Perspective. J Am Stat Assoc. Taylor & Francis; 1993;88:1001–12. (Matthew)~~
 * August 6: Park DK, Gelman A, Bafumi J. Bayesian Multilevel Estimation with Poststratification: State-Level Estimates from National Polls. Polit Anal. Cambridge University Press; 2004;12:375–85. (Mike)
 * August 13: Si Y, Pillai NS, Gelman A. Bayesian Nonparametric Weighted Sampling Inference. Bayesian Anal. International Society for Bayesian Analysis; 2015;10:605–25. (Taylor)
 * August 20: Liu B, Lahiri P, Kalton G. Hierarchical Bayes modeling of survey-weighted small area proportions. Proceedings of the American Statistical Association, Survey Research Section. asasrms.org; 2007. p. 3181–6.
